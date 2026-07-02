@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Gemini Agent / tooling scaffolding
+.gemini-agent/
+.task_registry.json
+runs/
+ignore/
+
+# Generated spec exports (source of truth is specs/info.md)
+info.html
+info.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
